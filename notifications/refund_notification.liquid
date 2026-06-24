@@ -736,7 +736,6 @@
   </td>
 </tr>
 
-        <div class="payment-terms">
           {% assign next_amount_due = total_price %}
           {% if next_payment %}
             {% assign next_amount_due = next_payment.amount_due %}
@@ -782,7 +781,6 @@
 </tr>
 
           {% endif %}
-        </div>
       {% elsif transaction_amount != total_price %}
 
 <tr class="subtotal-line">
@@ -796,7 +794,6 @@
   </td>
 </tr>
 
-        <div class="payment-terms">
 
 <tr class="subtotal-line">
   <td class="subtotal-line__title">
@@ -809,7 +806,6 @@
   </td>
 </tr>
 
-        </div>
       {% else %}
 
 <tr class="subtotal-line">
