@@ -22,6 +22,8 @@ Customized Shopify order notification email templates for **Ready Steady Shade**
 | `refund_notification.liquid` | Refund notification |
 | `payment_receipt.liquid` | Payment receipt |
 | `order_edited.liquid` | Order edited ("Your order was updated") |
+| `return_created.liquid` | Return created — return shipping label / instructions + return summary |
+| `return_request_declined.liquid` | Return request declined — reason note + return summary |
 
 ## "Track Your Order" card
 
